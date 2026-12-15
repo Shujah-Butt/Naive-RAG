@@ -1,0 +1,8 @@
+[NOTE-1: What Is Naive RAG]
+Naive RAG is the foundational Retrieval-Augmented Generation architecture. It processes raw documents into chunks, converts those chunks into vector representations, retrieves the top-k most similar chunks for a user query, and passes them into a prompt to generate an answer.
+
+[NOTE-2: Fixed Chunking and Top-K Retrieval]
+In a basic Naive RAG setup, documents are split into fixed-length character or token windows and ranked by similarity (such as cosine similarity) against the query embedding. While simple and fast to prototype, retrieved chunks can occasionally lack surrounding context or miss exact keyword matches.
+
+[NOTE-3: Grounding Answers]
+Passing retrieved chunks directly into the generation step helps anchor responses in external documents and allows the system to display which source chunks were used.
