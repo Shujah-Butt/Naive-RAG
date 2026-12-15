@@ -10,6 +10,7 @@ A clean, interactive implementation of **Naive Retrieval-Augmented Generation (R
 
 ## Project Structure
 ```text
+
 naive-rag/
 ├── .gitignore
 ├── app.py
@@ -19,7 +20,7 @@ naive-rag/
 │   └── naive_rag.py
 ├── requirements.txt
 └── README.md
-
+```
 ## Setup Instructions
 
 
@@ -38,11 +39,10 @@ pip install -r requirements.txt
 ## Execution Steps
 
 ### Run CLI Pipeline
-bash
 
 python src/naive_rag.py
 
-```
+```bash
 Run Streamlit Frontend
 Bash
 streamlit run app.py
@@ -53,3 +53,4 @@ OPENAI_API_KEY is optional—the app runs out of the box with the grounded extra
 Bash
 export OPENAI_API_KEY="your_api_key_here"
 streamlit run app.py
+```
