@@ -39,12 +39,12 @@ pip install -r requirements.txt
 ## Execution Steps
 
 ### Run CLI Pipeline
-
-python src/naive_rag.py
-
 ```bash
-Run Streamlit Frontend
-Bash
+python src/naive_rag.py
+```
+
+### Run Streamlit Frontend
+```bash
 streamlit run app.py
 
 Optional: Enable LLM Synthesis
